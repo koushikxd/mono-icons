@@ -1,0 +1,24 @@
+{
+  "ignorePatterns": [
+    "dist/**",
+    ".next/**",
+    "node_modules/**",
+    "public/r/**",
+    "src/icons/**"
+  ],
+  "overrides": [
+    {
+      "files": ["*.md", "*.mdx"],
+      "options": {
+        "printWidth": 80,
+        "proseWrap": "always"
+      }
+    },
+    {
+      "files": ["*.json"],
+      "options": {
+        "printWidth": 120
+      }
+    }
+  ]
+}
