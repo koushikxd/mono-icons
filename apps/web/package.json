@@ -10,6 +10,7 @@
   "dependencies": {
     "@base-ui/react": "^1.0.0",
     "@mono-icons/env": "workspace:*",
+    "@mono-icons/react": "workspace:*",
     "babel-plugin-react-compiler": "^1.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

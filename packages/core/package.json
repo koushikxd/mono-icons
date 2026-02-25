@@ -1,0 +1,7 @@
+{
+  "name": "@mono-icons/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Raw SVGs for the Mono theme icons",
+  "scripts": {}
+}

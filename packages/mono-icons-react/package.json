@@ -1,0 +1,30 @@
+{
+  "name": "@mono-icons/react",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React components for Mono Icons",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@mono-icons/core": "workspace:*",
+    "framer-motion": "^12.34.3"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "catalog:"
+  }
+}
